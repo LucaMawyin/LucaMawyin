@@ -16,10 +16,9 @@
 
 </a>
 
-
 ### 🚀 About Me
 
-I am a software developer who enjoys clean UIs and responsive applications. I strive to make all of my projects as  accessible and available as possible.
+I am a software developer who enjoys clean UIs and responsive applications. I strive to make all of my projects as accessible and available as possible.
 
 😄 &nbsp;Pronouns: **he/him**
 
@@ -60,7 +59,6 @@ I am a software developer who enjoys clean UIs and responsive applications. I st
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
 </p>
 
-
 ### ⚛️ Libraries & Frameworks
 
 <p align="left">
@@ -79,8 +77,6 @@ I am a software developer who enjoys clean UIs and responsive applications. I st
   <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
   <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="Scikit-learn" />
 </p>
-
-
 
 ### 🛠️ Tools & Technologies
 
@@ -104,8 +100,12 @@ I am a software developer who enjoys clean UIs and responsive applications. I st
   <img src="https://img.shields.io/badge/Raspberry%20Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white" alt="Raspberry Pi" />
 </p>
 
-
 ### 📈 Contribution Graph
+
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph-gold-gamma.vercel.app/graph?username=LucaMawyin&bg_color=00000000&color=2f81f7&line=2f81f7&point=c9d1d9&area=true&hide_border=true" alt="activity graph" />
+  <img
+    width="100%"
+    src="./profile-3d-contrib/profile-green-animate.svg"
+    alt="Luca Mawyin's 3D GitHub Contribution Graph"
+  />
 </p>
