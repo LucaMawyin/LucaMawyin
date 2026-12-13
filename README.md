@@ -105,7 +105,7 @@ I am a software developer who enjoys clean UIs and responsive applications. I st
 <p align="center">
   <img
     width="100%"
-    src="https://github-readme-activity-graph.vercel.app/graph?username=LucaMawyin&bg_color=0d1117&color=00ff99&line=00ff99&point=ffffff&area=true&hide_border=true"
+    src="https://raw.githubusercontent.com/LucaMawyin/LucaMawyin/output/activity-graph.svg"
     alt="Luca Mawyin's GitHub Activity Graph"
   />
 </p>
